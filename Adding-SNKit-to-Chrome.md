@@ -1,1 +1,1 @@
-1. Download SNKit as a zip file using the "Clone or download" button from [here]https://github.com/jtandy13/SNKit
+1. Download SNKit as a zip file using the "Clone or download" button from [here](https://github.com/jtandy13/SNKit)
